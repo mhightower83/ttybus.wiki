@@ -1,0 +1,1 @@
+Originally found reference at https://unix.stackexchange.com/questions/12800/cloning-splitting-a-serial-port-com-port-in-ubuntu
